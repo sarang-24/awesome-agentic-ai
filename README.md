@@ -56,6 +56,7 @@ Platforms to trace, debug, monitor, and evaluate the performance of agent workfl
 
 * **[AgentOps](https://github.com/AgentOps-AI/agentops)** - Dashboard to trace, evaluate, and benchmark agent workflows, actions, and costs.
 * **[LangSmith](https://www.langchain.com/langsmith)** - Platform to trace, debug, test, and evaluate LLM applications and agents.
+* **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Group step-level observations and receipts in a mission manifest and compare n8n runs with matching IDs.
 * **[Phoenix](https://github.com/Arize-AI/phoenix)** - Open-source AI observability platform for tracking, evaluating, and tracing LLM/RAG.
 * **[Langfuse](https://github.com/langfuse/langfuse)** - Open-source LLM engineering platform for tracing, analytics, and prompt management.
 * **[OpenLit](https://github.com/openlit/openlit)** - Open-source monitoring tool for LLMs and agents built with OpenTelemetry.
